@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+    height: 100vh;
+  }
+
+  html {
+    overflow: hidden;
+    height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 
+           text-white rounded-xl font-medium transition-all duration-200 transform hover:scale-105 
+           focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 shadow-lg shadow-sky-500/30
+           active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-gradient-to-r from-gray-700 to-gray-800 hover:from-gray-800 hover:to-gray-900
+           text-white rounded-xl font-medium transition-all duration-200 transform hover:scale-105
+           focus:outline-none focus:ring-2 focus:ring-gray-600 focus:ring-offset-2 shadow-lg shadow-gray-700/20
+           active:scale-95;
+  }
+
+  .btn-danger {
+    @apply px-6 py-3 bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700
+           text-white rounded-xl font-medium transition-all duration-200 transform hover:scale-105
+           focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 shadow-lg shadow-red-500/30
+           active:scale-95;
+  }
+
+  .btn-success {
+    @apply px-6 py-3 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700
+           text-white rounded-xl font-medium transition-all duration-200 transform hover:scale-105
+           focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 shadow-lg shadow-emerald-500/30
+           active:scale-95;
+  }
+
+  .control-group {
+    @apply flex items-center gap-3 px-4 py-3 bg-white/50 backdrop-blur-sm rounded-xl 
+           border border-gray-200/50 shadow-sm hover:shadow-md transition-all duration-200;
+  }
+
+  .slider-custom {
+    @apply h-2 bg-gradient-to-r from-gray-200 to-gray-300 rounded-full appearance-none cursor-pointer 
+           accent-blue-500 transition-all duration-200;
+  }
+
+  .slider-custom::-webkit-slider-thumb {
+    @apply appearance-none w-5 h-5 bg-gradient-to-br from-sky-500 to-blue-600 rounded-full 
+           cursor-pointer shadow-lg hover:shadow-xl transition-all duration-200;
+  }
+
+  .slider-custom::-moz-range-thumb {
+    @apply w-5 h-5 bg-gradient-to-br from-sky-500 to-blue-600 rounded-full 
+           cursor-pointer shadow-lg hover:shadow-xl transition-all duration-200;
+  }
+}
+
+
